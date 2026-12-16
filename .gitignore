@@ -1,0 +1,4 @@
+.obsidian/
+build/
+*.o
+*.exe
